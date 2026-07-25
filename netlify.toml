@@ -1,0 +1,21 @@
+# Netlify configuration — @professorSK · Ind AS 115 (static site, no build step)
+[build]
+  publish = "."
+  command = ""
+
+# Long-cache the versioned assets (they carry ?v=N cache-busting in index.html)
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+# Always serve index.html (hash-router SPA); harmless catch-all for any stray path
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

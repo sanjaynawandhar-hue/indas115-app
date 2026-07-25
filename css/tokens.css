@@ -1,0 +1,142 @@
+/* ============================================================
+   @professorSK · Ind AS 115 — Design Tokens
+   Single source of truth for colour, type, space, motion.
+   Swap the --brand-* values to re-skin the entire app.
+   Palette: light sky-blue identity.
+   ============================================================ */
+
+:root {
+  /* ---- Brand seed (change these to re-brand) ---- */
+  --brand-primary:   #2B8AF0;   /* azure blue */
+  --brand-primary-2: #5CB0FF;   /* lighter sky-blue for gradients */
+  --brand-accent:    #38BDF8;   /* sky */
+  --brand-accent-2:  #7CD4FC;   /* light sky */
+  --brand-verify:    #F5B84B;   /* amber — "verify against the bare standard" */
+  --brand-danger:    #FF6B81;
+  --brand-ok:        #2ECFA0;
+
+  /* ---- Radii ---- */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --r-pill: 999px;
+
+  /* ---- Spacing scale ---- */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px;
+  --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
+
+  /* ---- Type ---- */
+  --font-sans: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, "SF Mono", Menlo, monospace;
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.86rem;
+  --fs-base: 0.98rem;
+  --fs-md: 1.12rem;
+  --fs-lg: 1.4rem;
+  --fs-xl: 1.9rem;
+  --fs-2xl: 2.6rem;
+  --fs-3xl: 3.4rem;
+  --lh: 1.65;
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(.22,.61,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  --dur-1: 140ms;
+  --dur-2: 260ms;
+  --dur-3: 460ms;
+
+  --maxw: 1120px;
+  --sidebar-w: 296px;
+}
+
+/* ============================================================
+   LIGHT (default) — light sky-blue, airy, premium
+   ============================================================ */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-0: #E8F2FE;   /* light sky page tint */
+  --bg-1: #F5FAFF;
+  --bg-2: #FFFFFF;
+
+  --glass:        rgba(255,255,255,0.64);
+  --glass-strong: rgba(255,255,255,0.86);
+  --glass-brd:    rgba(43,138,240,0.18);
+  --glass-brd-hi: rgba(43,138,240,0.38);
+
+  --ink-0: #0B1B30;
+  --ink-1: #294056;
+  --ink-2: #56708C;
+  --ink-3: #8AA2BE;
+
+  --line: rgba(43,138,240,0.14);
+  --line-strong: rgba(43,138,240,0.26);
+
+  --primary: #1E7FE3;
+  --accent:  #0E93C9;
+  --verify:  #C77D12;
+
+  --primary-soft: rgba(43,138,240,0.12);
+  --accent-soft:  rgba(56,189,248,0.14);
+  --verify-soft:  rgba(199,125,18,0.14);
+  --ok-soft:      rgba(20,170,130,0.13);
+
+  --shadow-lg: 0 30px 70px -34px rgba(20,80,170,0.34), 0 10px 30px -16px rgba(20,80,170,0.22);
+  --shadow-sm: 0 10px 26px -16px rgba(20,80,170,0.26);
+  --glow: 0 0 0 1px rgba(43,138,240,0.35), 0 0 30px -8px rgba(43,138,240,0.45);
+
+  --aur-1: rgba(56,189,248,0.34);
+  --aur-2: rgba(43,138,240,0.24);
+  --aur-3: rgba(124,212,252,0.30);
+  --aur-4: rgba(90,176,255,0.22);
+  --code-bg: rgba(232,242,254,0.9);
+}
+
+/* ============================================================
+   DARK — cohesive deep navy-blue (not violet)
+   ============================================================ */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-0: #050C18;   /* deep navy-black */
+  --bg-1: #0A1322;
+  --bg-2: #0F1B2E;
+
+  --glass:        rgba(18,32,56,0.55);
+  --glass-strong: rgba(22,38,66,0.80);
+  --glass-brd:    rgba(120,175,240,0.16);
+  --glass-brd-hi: rgba(120,185,255,0.36);
+
+  --ink-0: #EAF3FF;
+  --ink-1: #B8C9E7;
+  --ink-2: #8397B8;
+  --ink-3: #5A6A88;
+
+  --line: rgba(120,175,240,0.12);
+  --line-strong: rgba(120,175,240,0.22);
+
+  --primary: var(--brand-primary);
+  --accent:  var(--brand-accent);
+  --verify:  var(--brand-verify);
+
+  --primary-soft: rgba(43,138,240,0.18);
+  --accent-soft:  rgba(56,189,248,0.15);
+  --verify-soft:  rgba(245,184,75,0.15);
+  --ok-soft:      rgba(46,207,160,0.15);
+
+  --shadow-lg: 0 30px 80px -30px rgba(0,0,0,0.85), 0 8px 30px -12px rgba(0,0,0,0.6);
+  --shadow-sm: 0 8px 24px -12px rgba(0,0,0,0.7);
+  --glow: 0 0 0 1px rgba(43,138,240,0.42), 0 0 34px -6px rgba(56,189,248,0.55);
+
+  --aur-1: rgba(43,138,240,0.42);
+  --aur-2: rgba(56,189,248,0.32);
+  --aur-3: rgba(92,176,255,0.28);
+  --aur-4: rgba(124,212,252,0.22);
+  --code-bg: rgba(6,14,26,0.72);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
